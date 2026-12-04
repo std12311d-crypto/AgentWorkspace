@@ -45,3 +45,6 @@ dist/
 build/
 out/
 *.zip
+
+# Local Agent data (workspace memory, per-host caches)
+.workbuddy/
