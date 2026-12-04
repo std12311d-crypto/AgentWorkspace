@@ -1,0 +1,3 @@
+[submodule "vendors/dbskill"]
+	path = vendors/dbskill
+	url = https://github.com/dontbesilent2025/dbskill.git

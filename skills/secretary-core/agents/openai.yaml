@@ -1,0 +1,3 @@
+interface:
+  display_name: "secretary-core"
+  short_description: "Resume and coordinate shared cross-project state"

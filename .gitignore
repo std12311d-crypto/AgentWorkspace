@@ -1,0 +1,47 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+credentials.*
+*token*.json
+*cookie*
+
+# Customer and private raw data
+private/
+raw-chats/
+customer-data/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs, caches, temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+.cache/
+tmp/
+temp/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build output
+dist/
+build/
+out/
+*.zip
