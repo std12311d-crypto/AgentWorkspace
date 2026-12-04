@@ -1,0 +1,11 @@
+# Publish workspace to a private GitHub repository
+
+- Date: 2026-12-04 Asia/Shanghai
+- Decision: keep a private GitHub copy of this workspace as the shared read surface for web Agents (ChatGPT, Claude, Gemini).
+- Repository: `https://github.com/std12311d-crypto/AgentWorkspace` (private, branch `main`).
+- Entry for web Agents: `AGENT_ENTRY.md`, which only fixes the read order.
+- Scope kept: navigation, cross-project state, first-party Skill, vendor pointer.
+- Scope excluded: project-local facts, `E:/Projects/Aiayna Luxury` content, credentials, raw private conversations, caches and build output.
+- Vendor handling: `vendors/dbskill` is a Git submodule pinned to `4e67147` (v3.11.0), not a flattened copy.
+- Constraint: the cloud copy is read-oriented. Local absolute paths (`E:/Projects/...`) stay meaningless to web Agents; they must report the gap instead of inferring project state.
+- Review trigger: before any project needs its facts readable from the web, or before the repository visibility changes.
