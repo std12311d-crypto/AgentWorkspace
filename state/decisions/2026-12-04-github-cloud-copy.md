@@ -1,8 +1,10 @@
 # Publish workspace to a private GitHub repository
 
 - Date: 2026-12-04 Asia/Shanghai
-- Decision: keep a private GitHub copy of this workspace as the shared read surface for web Agents (ChatGPT, Claude, Gemini).
-- Repository: `https://github.com/std12311d-crypto/AgentWorkspace` (private, branch `main`).
+- Decision: keep a GitHub copy of this workspace as the shared read surface for web Agents (ChatGPT, Claude, Gemini).
+- Repository: `https://github.com/std12311d-crypto/AgentWorkspace` (branch `main`).
+- Visibility: public since 2026-12-04, so web Agents can read it from the link without authorizing an account. Originally created private; changed at user request.
+- Visibility tradeoff accepted: anyone can read the contents, including project names, local path structure, and the decision history. No credentials, customer data, or project facts are stored here.
 - Entry for web Agents: `AGENT_ENTRY.md`, which only fixes the read order.
 - Scope kept: navigation, cross-project state, first-party Skill, vendor pointer.
 - Scope excluded: project-local facts, `E:/Projects/Aiayna Luxury` content, credentials, raw private conversations, caches and build output.
