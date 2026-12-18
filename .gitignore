@@ -16,8 +16,6 @@ private/
 raw-chats/
 customer-data/
 outputs/discord-sv-export/
-# Retained SV chat archive stays local-only in the public cloud copy
-foundations/sv/archive/
 
 # OS noise
 .DS_Store
