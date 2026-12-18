@@ -1,14 +1,9 @@
-# Agent entry
+# AgentWorkspace entry
 
-This is the shared entry point for web Agents (ChatGPT, Claude, Gemini) reading this workspace as a cloud copy.
+AgentWorkspace is the global constitutional, memory and coordination root for the user's connected AI hosts. It is not a peer project.
 
-Read these files in order before doing anything else:
+Read `CHARTER.md`, `MEMORY.md`, `SOURCE_OF_TRUTH.md`, `AGENTS.md`, then follow the relevant L1 pointer. `skills/agent-workspace-core/SKILL.md` defines participation; `skills/secretary-core/SKILL.md` handles short commands and state records.
 
-1. `AGENTS.md`
-2. `SOURCE_OF_TRUTH.md`
-3. `state/PROJECT_REGISTRY.md`
-4. `state/CURRENT_FOCUS.md`
+For a target project, keep its root and truth unchanged, resolve it through `state/PROJECT_REGISTRY.md`, and read its own Agent rules before acting. A web Agent that cannot access a recorded local path must say so and must not turn a coordination summary into project truth.
 
-Then follow the rules and truth hierarchy those files define. Do not restate project status here; this file is a pointer only.
-
-Note: this repository is a navigation and cross-project state copy. Project facts live in each project's own files. Paths such as `E:/Projects/...` refer to the local machine and are not readable from the web; when a local path is unreachable, report the gap instead of guessing project state.
+Shared files do not make multiple Hosts one mind. Each Agent may retain its own identity; shared continuity comes from the charter, memory protocol and sourced records.

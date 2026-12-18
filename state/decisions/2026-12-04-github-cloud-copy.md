@@ -1,6 +1,6 @@
 # Publish workspace to a private GitHub repository
 
-- Date: 2026-12-04 Asia/Shanghai
+- Date: 2026-12-04
 - Decision: keep a GitHub copy of this workspace as the shared read surface for web Agents (ChatGPT, Claude, Gemini).
 - Repository: `https://github.com/std12311d-crypto/AgentWorkspace` (branch `main`).
 - Visibility: public since 2026-12-04, so web Agents can read it from the link without authorizing an account. Originally created private; changed at user request.

@@ -1,6 +1,6 @@
 # Aiayna Luxury pointer
 
-Updated: 2026-12-04 Asia/Shanghai
+Updated: 2026-12-04
 
 - Root: `E:/Projects/Aiayna Luxury`
 - Rules: `AGENTS.md`

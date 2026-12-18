@@ -1,6 +1,7 @@
 # Secretary foundation decision
 
-- Date: 2026-12-04 Asia/Shanghai
+- Status: superseded on 2026-12-18 by `2026-12-18-ai-human-partnership-charter.md`; retained as foundation history.
+- Date: 2026-12-04
 - Decision: use a layered secretary architecture instead of treating dbskill as the complete Agent.
 - Location: `E:/Projects/AgentWorkspace` for the initial implementation.
 - Layers: secretary core, shared state, project-local truth, external capability libraries, and later host bridges.
